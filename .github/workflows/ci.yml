@@ -1,0 +1,26 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Vérifier la syntaxe JavaScript et les JSON
+        run: |
+          for f in $(find BACKEND FRONTEND -name '*.js' -not -path '*node_modules*'); do node --check "$f"; done
+          node -e "JSON.parse(require('fs').readFileSync('BACKEND/package.json'));JSON.parse(require('fs').readFileSync('FRONTEND/package.json'));console.log('JSON OK')"
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Vérifier les fichiers essentiels
+        run: |
+          for f in README.md CHANGELOG.md LICENSE assets/banner.svg .github/SECURITY.md; do test -f "$f" || exit 1; done
