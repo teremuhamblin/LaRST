@@ -1,12 +1,42 @@
-# LaRST
+<div align="center">
 
-**Plateforme open-source de gestion des bénévoles, bénéficiaires et missions solidaires**
+![LaRST](assets/banner.svg)
 
-* **Version actuelle :** `1.0.0` (MVP) — **Prochaine version :** `1.1.0` *(en préparation)*
-* **Licence :** MIT
+# 🚐 LaRST
 
-> **La RST** est une plateforme web open-source destinée aux structures solidaires, et notamment à **La Roulotte Solidaire Toulouse**.  
-> Elle permet de gérer efficacement les bénévoles, les bénéficiaires et les missions, avec une approche simple, éthique, accessible et respectueuse des données personnelles.
+### Plateforme open-source de gestion des bénévoles, bénéficiaires et missions solidaires
+
+[![Version](https://img.shields.io/badge/version-1.1.0-ea580c?style=for-the-badge)](https://github.com/teremuhamblin/LaRST/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/LaRST/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/teremuhamblin/LaRST/actions/workflows/ci.yml)
+[![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=for-the-badge&logo=node.js&logoColor=white)](#)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Base%20de%20donn%C3%A9es-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](#)
+[![React](https://img.shields.io/badge/React-Vite-61DAFB?style=for-the-badge&logo=react&logoColor=black)](#)
+[![Licence](https://img.shields.io/badge/licence-MIT-green?style=for-the-badge)](LICENSE)
+[![RGPD](https://img.shields.io/badge/RGPD-Respect%20des%20donn%C3%A9es-7c3aed?style=for-the-badge)](#)
+
+**La RST** est une plateforme web open-source destinée aux structures solidaires, notamment **La Roulotte Solidaire Toulouse** : gérer les bénévoles, les bénéficiaires et les missions, simplement, éthiquement et dans le respect des données personnelles.
+
+</div>
+
+## 📑 Sommaire
+
+- [🎯 Objectifs du projet](#-objectifs-du-projet)
+- [🧱 Architecture du projet](#-architecture-du-projet)
+- [🗂️ Arborescence du projet](#️-arborescence-du-projet)
+- [🗃️ Modèle de données](#️-modèle-de-données-cible-v110)
+- [🔐 Sécurité & RGPD](#-sécurité--rgpd)
+- [🚀 Démarrage rapide](#-démarrage-rapide)
+
+## 🔄 Vue d’ensemble
+
+```mermaid
+flowchart LR
+    U[👥 Bénévoles & coordinateurs] --> F[🖥️ Frontend React + Vite]
+    F -->|API REST| B[⚙️ Backend Node.js + Express]
+    B --> A[🔐 Auth & RBAC]
+    B --> DB[(🗄️ PostgreSQL)]
+    B --> M[📅 Missions & mode terrain]
+```
 
 ---
 
@@ -257,3 +287,25 @@ Les contributions sont les bienvenues : code, documentation, retours terrain, ac
 
 **Version actuelle : `1.0.0`** — MVP fonctionnel  
 **Chantier actif : `1.1.0`** — Sécurisation RGPD, ergonomie terrain et déploiement associatif simplifié.
+
+
+## 🔐 Sécurité & RGPD
+
+- 🔑 Authentification et contrôle d’accès par rôles (`admin`, `coordinator`, `volunteer`)
+- 🛡️ En-têtes de sécurité HTTP (Helmet) et CORS contrôlé
+- 🙈 Pseudonymisation des bénéficiaires (`display_name`) et cloisonnement des notes sensibles
+- 📋 Consentement RGPD suivi et archivage des fiches
+- 🚨 Vulnérabilité : voir [SECURITY.md](.github/SECURITY.md)
+
+## 🚀 Démarrage rapide
+
+```bash
+# Backend
+cd BACKEND && npm install && npm start
+
+# Frontend
+cd FRONTEND && npm install && npm run dev
+```
+
+> [!NOTE]
+> Configurez vos variables d’environnement à partir des fichiers `.env.example` avant de démarrer.
