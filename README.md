@@ -51,6 +51,7 @@ flowchart LR
 ---
 
 ### 🎯 Objectifs du projet
+[![CodeQL](https://github.com/teremuhamblin/LaRST/actions/workflows/codeql.yml/badge.svg)](https://github.com/teremuhamblin/LaRST/actions/workflows/codeql.yml)
 
 La plateforme couvre les besoins essentiels d’une association de terrain, de la coordination en amont jusqu’à l’action mobile :
 
