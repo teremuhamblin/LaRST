@@ -1,18 +1,28 @@
 <div align="center">
 
 ![LaRST](assets/banner.svg)
+</div>
+
+<div align="right"
+
+###### README.md >> markdown
+
+[![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/LaRST/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/teremuhamblin/LaRST/actions/workflows/ci.yml)
+</div>
+
+---
 
 # 🚐 LaRST
-
+[![Version](https://img.shields.io/badge/version-1.1.0-ea580c?style=for-the-badge)](https://github.com/teremuhamblin/LaRST/releases)
 ### Plateforme open-source de gestion des bénévoles, bénéficiaires et missions solidaires
 
-[![Version](https://img.shields.io/badge/version-1.1.0-ea580c?style=for-the-badge)](https://github.com/teremuhamblin/LaRST/releases)
-[![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/LaRST/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/teremuhamblin/LaRST/actions/workflows/ci.yml)
-[![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=for-the-badge&logo=node.js&logoColor=white)](#)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Base%20de%20donn%C3%A9es-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](#)
+---
+
+[![Node.js](https://img.shields.io/badge/Node.js-Express-61DAFB?style=for-the-badge&logo=node.js&logoColor=white)](#)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Base%20de%20donn%C3%A9es-61DAFB?style=for-the-badge&logo=postgresql&logoColor=white)](#)
 [![React](https://img.shields.io/badge/React-Vite-61DAFB?style=for-the-badge&logo=react&logoColor=black)](#)
-[![Licence](https://img.shields.io/badge/licence-MIT-green?style=for-the-badge)](LICENSE)
-[![RGPD](https://img.shields.io/badge/RGPD-Respect%20des%20donn%C3%A9es-7c3aed?style=for-the-badge)](#)
+[![Licence](https://img.shields.io/badge/licence-MIT-61DAFB?style=for-the-badge)](LICENSE)
+[![RGPD](https://img.shields.io/badge/RGPD-Respect%20des%20donn%C3%A9es-61DAFB?style=for-the-badge)](#)
 
 **La RST** est une plateforme web open-source destinée aux structures solidaires, notamment **La Roulotte Solidaire Toulouse** : gérer les bénévoles, les bénéficiaires et les missions, simplement, éthiquement et dans le respect des données personnelles.
 
