@@ -6,19 +6,17 @@
 
 import express from "express";
 import cors from "cors";
-import config from "../config/config.js";
+import config from "../../config/config.js";
 
 // Import des routes (exemples)
-import volunteersRouter from "./routes/volunteers.js";
-import beneficiariesRouter from "./routes/beneficiaries.js";
-import missionsRouter from "./routes/missions.js";
-
-const authRoutes = require('./modules/auth/auth.routes');
-
-// ...
-app.use('/api/auth', authRoutes);
+import volunteersRouter from "../routes/volunteers.js";
+import beneficiariesRouter from "../routes/beneficiaries.js";
+import missionsRouter from "../routes/missions.js";
+import v110Router from "./modules/v110/v110.routes.js";
+import helmet from "helmet";
 
 const app = express();
+app.use(helmet());
 
 // ------------------------------------------------------------
 // Middlewares globaux
@@ -55,6 +53,7 @@ app.use((req, res, next) => {
 app.use(`${config.api.prefix}/volunteers`, volunteersRouter);
 app.use(`${config.api.prefix}/beneficiaries`, beneficiariesRouter);
 app.use(`${config.api.prefix}/missions`, missionsRouter);
+app.use(`${config.api.prefix}`, v110Router);
 
 // ------------------------------------------------------------
 // Route de test / healthcheck

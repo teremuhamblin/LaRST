@@ -1,0 +1,9 @@
+/* 🖨️ LaRST — Mode Terrain : feuille de route imprimable */
+@media print {
+  nav, .no-print { display: none !important; }
+  body { font-size: 12pt; color: #000; background: #fff; }
+  .terrain-card { border: 1px solid #000; page-break-inside: avoid; padding: 8pt; margin-bottom: 8pt; }
+  a::after { content: " (" attr(href) ")"; font-size: 9pt; }
+}
+.terrain-card { border-radius: 12px; padding: 1rem; }
+@media (max-width: 640px) { .terrain-card { font-size: 1.05rem; } }
