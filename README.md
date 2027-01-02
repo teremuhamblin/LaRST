@@ -320,3 +320,10 @@ cd FRONTEND && npm install && npm run dev
 
 > [!NOTE]
 > Configurez vos variables d’environnement à partir des fichiers `.env.example` avant de démarrer.
+
+## 🔐 Minimisation et rétention des données
+
+- Ne collecter pour chaque bénévole et bénéficiaire que les champs nécessaires à la mission ; tout champ optionnel doit être justifié.
+- Définir une durée de rétention par catégorie de données et purger ou anonymiser au-delà, y compris dans les sauvegardes selon leur rotation.
+- Journaliser les accès aux données personnelles (qui, quand, quelle fiche) sans journaliser leur contenu.
+- Tester l'export et la suppression d'une fiche complète : le droit à l'effacement doit fonctionner avant d'être promis.
